@@ -25,7 +25,7 @@ sealed interface AppError {
         override val retryable = true
     }
 
-    /** The server failed (5xx). */
+    /** The server failed (5xx) or asked the client to wait and try again (408, 429). */
     data class Server(val code: Int) : AppError {
         override val retryable = true
     }
@@ -52,7 +52,8 @@ sealed interface AppError {
 
     companion object {
         fun fromHttpStatus(code: Int, reason: String): AppError = when (code) {
-            in 500..599 -> Server(code)
+            // 408 Request Timeout and 429 Too Many Requests are temporary, like a 5xx.
+            in 500..599, 408, 429 -> Server(code)
             else -> Rejected(code, reason)
         }
     }
