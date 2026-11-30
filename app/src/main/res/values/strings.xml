@@ -1,3 +1,49 @@
 <resources>
     <string name="app_name">Bug Tracker</string>
+
+    <string name="new_issue">New issue</string>
+    <string name="edit_issue">Edit issue</string>
+    <string name="title_hint">Title</string>
+    <string name="description_hint">Description</string>
+    <string name="priority">Priority</string>
+    <string name="status">Status</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="discard_changes">Discard changes</string>
+    <string name="sync_now">Sync now</string>
+    <string name="no_issues">No issues yet. Tap + to report one.</string>
+    <string name="cd_new_issue">Report a new issue</string>
+
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="priority_critical">Critical</string>
+    <string name="status_open">Open</string>
+    <string name="status_in_progress">In progress</string>
+    <string name="status_resolved">Resolved</string>
+    <string name="status_closed">Closed</string>
+
+    <!-- priority · status · created -->
+    <string name="issue_meta">%1$s · %2$s · %3$s</string>
+    <string name="all_synced">All changes synced</string>
+    <plurals name="changes_waiting">
+        <item quantity="one">%d change waiting to sync</item>
+        <item quantity="other">%d changes waiting to sync</item>
+    </plurals>
+    <string name="waiting_to_sync">Waiting to sync</string>
+    <string name="sync_failed_tap_retry">Sync failed: %1$s. Tap to retry.</string>
+    <string name="retrying">Retrying sync</string>
+
+    <string name="saved_will_sync">Saved. It will sync when you are online.</string>
+    <string name="draft_restored">Restored your unsaved changes</string>
+    <string name="delete_issue_title">Delete this issue?</string>
+    <string name="delete_issue_message">It will be removed from every device after the next sync.</string>
+
+    <string name="error_title_required">Title is required</string>
+    <string name="error_title_too_long">Title must be %1$d characters or fewer</string>
+    <string name="error_description_too_long">Description must be %1$d characters or fewer</string>
+    <string name="error_network">No connection. Your change is saved and will sync later.</string>
+    <string name="error_server">The server had a problem (%1$d). Retrying automatically.</string>
+    <string name="error_not_found">This issue was deleted.</string>
+    <string name="error_unexpected">Something went wrong. Please try again.</string>
 </resources>
