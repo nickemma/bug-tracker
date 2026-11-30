@@ -60,7 +60,7 @@ class WorkManagerSyncScheduler(context: Context) : SyncScheduler {
     override fun requestSync() {
         val request = OneTimeWorkRequestBuilder<SyncWorker>()
             .setConstraints(needsNetwork)
-            // 10 s, 20 s, 40 s ... capped by WorkManager at 5 hours
+            // Starts at WorkManager's 10 s minimum and roughly doubles each retry, capped at 5 hours.
             .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 10, TimeUnit.SECONDS)
             .build()
         // APPEND_OR_REPLACE: a change made during a running sync queues one more run,
