@@ -1,0 +1,14 @@
+# Gradle / Android Studio
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Server data
+server/issues.json
+server/issues.json.tmp
