@@ -49,7 +49,7 @@ place they are wired together.
 | Failure | Classified as | What happens |
 |---|---|---|
 | No connection, timeout | `AppError.Network` | Run stops; WorkManager retries with exponential backoff (10 s, 20 s, 40 s ...) once a network is available |
-| HTTP 5xx | `AppError.Server` | Retried with backoff |
+| HTTP 5xx, 408, 429 | `AppError.Server` | Retried with backoff |
 | HTTP 4xx | `AppError.Rejected` | Not retried; the issue shows "Sync failed, tap to retry"; editing it also retries |
 | Bad JSON | `AppError.Unexpected` | Not retried, so it cannot loop |
 

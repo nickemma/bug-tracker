@@ -17,6 +17,11 @@ class AppErrorTest {
     }
 
     @Test
+    fun `timeouts and rate limits are retryable`() {
+        for (code in listOf(408, 429)) assertTrue(AppError.fromHttpStatus(code, "").retryable, "$code")
+    }
+
+    @Test
     fun `network failures are retryable`() {
         assertTrue(AppError.Network.retryable)
     }

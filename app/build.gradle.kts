@@ -15,8 +15,8 @@ android {
         applicationId = "com.nickemma.bugtracker"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
 
         // 10.0.2.2 is the host machine as seen from the Android emulator.
         buildConfigField("String", "API_BASE_URL", "\"http://10.0.2.2:8080/api/\"")
